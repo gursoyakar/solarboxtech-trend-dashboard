@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-03T04:47:01.974397+00:00",
+  "generated_at": "2026-12-04T05:49:33.249625+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 3",
+      "title": "How to Make a Battery at Home That Lasts for Years (No Lithium Needed)",
+      "url": "https://www.youtube.com/watch?v=05OqJSZKEuQ",
+      "published": "2026-12-03T21:15:46+00:00"
+    },
+    {
+      "channel": "Undecided with Matt Ferrell",
+      "title": "Could the ocean save the Colorado River?",
+      "url": "https://www.youtube.com/watch?v=kadCUv8KFp4",
+      "published": "2026-12-03T13:17:05+00:00"
+    },
+    {
+      "channel": "Two Bit da Vinci",
+      "title": "America’s Nuclear Waste Promise Costs Taxpayers $2 Million a Day",
+      "url": "https://www.youtube.com/watch?v=A09dTt48Xe0",
+      "published": "2026-12-03T13:15:31+00:00"
+    },
     {
       "channel": "Kanal 4",
       "title": "This Turbine Doesn't Care Where the Wind Blows.t",
@@ -225,12 +243,6 @@
       "published": "2026-11-14T12:49:21+00:00"
     },
     {
-      "channel": "Kanal 3",
-      "title": "This $48 Greenworks Mower Battery Powers Your Cabin Lights for a Week (No Solar NEEDED!!)",
-      "url": "https://www.youtube.com/watch?v=Q3nNMXXtBMI",
-      "published": "2026-11-13T18:06:27+00:00"
-    },
-    {
       "channel": "Undecided with Matt Ferrell",
       "title": "What Do Coconuts Have To Do With Sodium-Ion Batteries?",
       "url": "https://www.youtube.com/watch?v=i4zd1y4pvAU",
@@ -238,7 +250,7 @@
     },
     {
       "channel": "Two Bit da Vinci",
-      "title": "2000 Mile Towing Test on my new EV Truck - NOT What I Expected...",
+      "title": "I Tried to PROVE That EV's Can Tow...",
       "url": "https://www.youtube.com/watch?v=bZviMGXzRtg",
       "published": "2026-11-12T12:48:07+00:00"
     },
@@ -387,22 +399,10 @@
       "published": "2026-09-22T12:12:34+00:00"
     },
     {
-      "channel": "Two Bit da Vinci",
-      "title": "The Truth About AI Data-center Energy & Water Use",
-      "url": "https://www.youtube.com/watch?v=gU5C4el2-nU",
-      "published": "2026-09-17T16:50:03+00:00"
-    },
-    {
       "channel": "Undecided with Matt Ferrell",
       "title": "The World’s Largest Air Battery Just Switched On",
       "url": "https://www.youtube.com/watch?v=N3EqEocLPJk",
       "published": "2026-09-15T12:16:55+00:00"
-    },
-    {
-      "channel": "Undecided with Matt Ferrell",
-      "title": "The Hidden Problem With Home Batteries",
-      "url": "https://www.youtube.com/watch?v=YrO9TArSK6o",
-      "published": "2026-09-08T12:16:52+00:00"
     },
     {
       "channel": "Ziroth Tech",
