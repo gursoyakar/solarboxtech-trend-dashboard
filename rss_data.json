@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-04T05:49:33.249625+00:00",
+  "generated_at": "2026-12-05T14:08:51.945828+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 4",
+      "title": "How to Make a Battery at Home That Lasts 50 Years (No Lithium Needed)",
+      "url": "https://www.youtube.com/watch?v=BVtJs3vg3hE",
+      "published": "2026-12-05T11:08:57+00:00"
+    },
+    {
+      "channel": "Kanal 3",
+      "title": "This $99 Costco Solar Battery Outlasts a $4,500 Generator During a Hurricane — No Noise, No Fuel!!",
+      "url": "https://www.youtube.com/watch?v=32mrcx0tt7M",
+      "published": "2026-12-05T10:44:30+00:00"
+    },
+    {
+      "channel": "Ziroth Tech",
+      "title": "Why Physicists Say This $15 Billion Reactor is Impossible",
+      "url": "https://www.youtube.com/watch?v=TWqExii6yZ0",
+      "published": "2026-12-04T14:14:03+00:00"
+    },
     {
       "channel": "Kanal 3",
       "title": "How to Make a Battery at Home That Lasts for Years (No Lithium Needed)",
@@ -52,7 +70,7 @@
     },
     {
       "channel": "Undecided with Matt Ferrell",
-      "title": "Drinkable Deep Sea Water: 18 Months Later",
+      "title": "How We Can Desalinate 260,000 Gallons A Day",
       "url": "https://www.youtube.com/watch?v=HU1a4raE8JI",
       "published": "2026-12-01T13:16:48+00:00"
     },
@@ -223,18 +241,6 @@
       "title": "This $69 Solar Panel Setup Powers My Cabin All Winter (No Rooftop NEEDED!)",
       "url": "https://www.youtube.com/watch?v=I-vzqCc3yw0",
       "published": "2026-11-15T17:14:23+00:00"
-    },
-    {
-      "channel": "Kanal 4",
-      "title": "STOP Buying $15,000 GENERATORS! Costco's $1,899 EcoFlow Power Station Explained",
-      "url": "https://www.youtube.com/watch?v=PeElO4k3MnI",
-      "published": "2026-11-14T20:38:07+00:00"
-    },
-    {
-      "channel": "Kanal 3",
-      "title": "STOP Buying $8,000 Standby Generators! This $1,899 Costco Power Station Changes Everything",
-      "url": "https://www.youtube.com/watch?v=0XeeonHChjk",
-      "published": "2026-11-14T18:17:28+00:00"
     },
     {
       "channel": "Two Bit da Vinci",
@@ -445,12 +451,6 @@
       "title": "This Jet is 100% Electric - It's Transforming an Industry",
       "url": "https://www.youtube.com/watch?v=PtzIWmM949s",
       "published": "2026-07-22T14:46:56+00:00"
-    },
-    {
-      "channel": "Ziroth Tech",
-      "title": "The LFP Battery 2.0 Just Broke The Limits",
-      "url": "https://www.youtube.com/watch?v=UK8M1Z2IH4E",
-      "published": "2026-07-01T10:58:56+00:00"
     }
   ]
 }
