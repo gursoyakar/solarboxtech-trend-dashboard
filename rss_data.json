@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-08T16:29:05.632804+00:00",
+  "generated_at": "2026-12-09T18:46:28.226889+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 3",
+      "title": "This Garden Hose Makes 4× More Power Than a Wind Turbine… And Runs 24/7!",
+      "url": "https://www.youtube.com/watch?v=sLsZqhpo9zg",
+      "published": "2026-12-09T07:33:19+00:00"
+    },
     {
       "channel": "Undecided with Matt Ferrell",
       "title": "Why Nobody Can Prove Cargo Sails Actually Save Fuel",
@@ -235,12 +241,6 @@
       "title": "The Home Battery I’d Buy Today",
       "url": "https://www.youtube.com/watch?v=Fb0i_u02SC8",
       "published": "2026-11-17T13:16:58+00:00"
-    },
-    {
-      "channel": "Kanal 3",
-      "title": "This $45 Harbor Freight Battery Could Replace Your RV Generator (Save Thousands!)",
-      "url": "https://www.youtube.com/watch?v=YhhKgSSCuSQ",
-      "published": "2026-11-16T20:16:33+00:00"
     },
     {
       "channel": "Two Bit da Vinci",
