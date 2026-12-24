@@ -1,7 +1,25 @@
 {
-  "generated_at": "2026-12-23T12:06:12.781440+00:00",
+  "generated_at": "2026-12-24T12:15:45.592574+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 4",
+      "title": "STOP Paying $5,000 for a Powerwall. Build This $50 BATTERY That Lasts 100 YEARS in One Weekend!!",
+      "url": "https://www.youtube.com/watch?v=fPWb6Ahf_tQ",
+      "published": "2026-12-23T16:51:29+00:00"
+    },
+    {
+      "channel": "Ziroth Tech",
+      "title": "They Power Nothing, But Save the Grid.",
+      "url": "https://www.youtube.com/watch?v=bBQF0YTdqEk",
+      "published": "2026-12-23T14:09:32+00:00"
+    },
+    {
+      "channel": "Two Bit da Vinci",
+      "title": "I Tested Plug In Solar So You Don't Have To",
+      "url": "https://www.youtube.com/watch?v=Psm_N-mgx9w",
+      "published": "2026-12-23T12:18:21+00:00"
+    },
     {
       "channel": "Kanal 3",
       "title": "This $160 Triple AutoZone Alternator Chain Replaces a $6,000 Homestead Generator",
@@ -231,12 +249,6 @@
       "published": "2026-11-30T16:46:59+00:00"
     },
     {
-      "channel": "Kanal 4",
-      "title": "I Test 8 Wood Stoves — Which One Is The Future Of Home Heating?",
-      "url": "https://www.youtube.com/watch?v=lBw_QKwuWaY",
-      "published": "2026-11-29T20:54:11+00:00"
-    },
-    {
       "channel": "Two Bit da Vinci",
       "title": "The Biggest Risk of the SUPER El Niño - NOT What you Think",
       "url": "https://www.youtube.com/watch?v=hJ1-BgIanB4",
@@ -399,12 +411,6 @@
       "published": "2026-09-29T12:00:12+00:00"
     },
     {
-      "channel": "Two Bit da Vinci",
-      "title": "How a Texas Startup Installs 40 kWh Batteries for $695",
-      "url": "https://www.youtube.com/watch?v=K9Bq83iqFrE",
-      "published": "2026-09-24T12:12:31+00:00"
-    },
-    {
       "channel": "Ziroth Tech",
       "title": "This Anode-Free Battery Just Broke Every Record (500Wh/kg)",
       "url": "https://www.youtube.com/watch?v=1ty1lVZ9JOw",
@@ -445,12 +451,6 @@
       "title": "This Breakthrough Just Made Batteries Insanely Cheap",
       "url": "https://www.youtube.com/watch?v=ajQyZ9xVqV4",
       "published": "2026-08-03T11:13:57+00:00"
-    },
-    {
-      "channel": "Ziroth Tech",
-      "title": "This Jet is 100% Electric - It's Transforming an Industry",
-      "url": "https://www.youtube.com/watch?v=PtzIWmM949s",
-      "published": "2026-07-22T14:46:56+00:00"
     }
   ]
 }
