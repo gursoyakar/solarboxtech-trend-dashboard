@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-25T12:00:23.938708+00:00",
+  "generated_at": "2026-12-26T11:32:25.991752+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 3",
+      "title": "This Turbine Promised 3x the Power. What Happened?",
+      "url": "https://www.youtube.com/watch?v=XVU8A_pz8_E",
+      "published": "2026-12-25T16:03:50+00:00"
+    },
     {
       "channel": "Kanal 4",
       "title": "STOP Paying $5,000 for a Powerwall. Build This $50 BATTERY That Lasts 100 YEARS in One Weekend!!",
@@ -223,12 +229,6 @@
       "title": "This Tesla Machine They Say Big Oil Buried — The Truth Is Stranger.",
       "url": "https://www.youtube.com/watch?v=bhvVkDq-dZs",
       "published": "2026-12-02T21:35:19+00:00"
-    },
-    {
-      "channel": "Kanal 3",
-      "title": "This $79 Walmart Battery Outlasts a $3,000 Generator During a Blackout — No Gas NEEDED!!",
-      "url": "https://www.youtube.com/watch?v=nuk7v4_xgrk",
-      "published": "2026-12-02T17:16:49+00:00"
     },
     {
       "channel": "Two Bit da Vinci",
