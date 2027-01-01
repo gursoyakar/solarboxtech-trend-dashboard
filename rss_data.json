@@ -1,7 +1,13 @@
 {
-  "generated_at": "2026-12-31T12:56:43.906708+00:00",
+  "generated_at": "2027-01-01T13:30:01.802867+00:00",
   "source": "YouTube public RSS feeds; view and subscriber counts are not included",
   "videos": [
+    {
+      "channel": "Kanal 3",
+      "title": "This Solar Panel Plugs Into Your Wall. Don't Buy It Yet.",
+      "url": "https://www.youtube.com/watch?v=AuwYURoVqAs",
+      "published": "2027-01-01T12:01:03+00:00"
+    },
     {
       "channel": "Two Bit da Vinci",
       "title": "Solving Sodium Ion Batteries Biggest Problem - Gamechanger?",
@@ -205,12 +211,6 @@
       "title": "Something Strange Is Going On With Nuclear Fusion",
       "url": "https://www.youtube.com/watch?v=TWqExii6yZ0",
       "published": "2026-12-04T14:14:03+00:00"
-    },
-    {
-      "channel": "Kanal 3",
-      "title": "How to Make a Battery at Home That Lasts for Years (No Lithium Needed)",
-      "url": "https://www.youtube.com/watch?v=05OqJSZKEuQ",
-      "published": "2026-12-03T21:15:46+00:00"
     },
     {
       "channel": "Undecided with Matt Ferrell",
